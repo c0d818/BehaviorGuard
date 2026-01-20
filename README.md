@@ -21,6 +21,7 @@ BehaviorGuard/
   drift_logs/
   BehaviorGuard_MARL/
   atari_roms/  
+```
 
 ## Requirements
 - Python, TensorFlow, numpy, opencv-python, tqdm, gym/gymnasium, ale-py, Pillow
@@ -34,7 +35,7 @@ Notes:
 - `<run_dir>` must contain `args.json` and a `checkpoints/` folder.
 - Output includes `per_step_drift.npy`.
 
-## Run drift guard mitigation (checkpoint-based)
+## Run drift guard mitigation
 ```bash
 python BehaviorGuard.py --folder <run_dir> --index <ckpt_step> --drift-log <path_to_per_step_drift.npy> \
   --guard-prob 0.5 --guard-mismatch-thresh 3 --window 5
