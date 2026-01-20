@@ -1,3 +1,7 @@
 *.pyc
 .idea/*
 data/*
+atari_roms/
+clean/
+drift_logs/
+pretrained/
