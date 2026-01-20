@@ -4,7 +4,7 @@ BehaviorGuard: Online Backdoor Defense for Deep Reinforcement Learning
 
 ## Models, Logs, and MARL Package
 
-This repository tracks **code only**. Due to GitHub size limits (and LFS quota), large artifacts
+This repository tracks **code only**. Large artifacts
 (models/checkpoints/logs and the MARL package) are provided as **Release assets**.
 
 1) Go to the **Releases** page of this repository and download:
