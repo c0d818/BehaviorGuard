@@ -2,6 +2,6 @@
 .idea/*
 data/*
 atari_roms/
-clean/
-drift_logs/
-pretrained/
+# clean/
+# drift_logs/
+# pretrained/
