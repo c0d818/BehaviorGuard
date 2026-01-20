@@ -2,7 +2,7 @@
 
 BehaviorGuard: Online Backdoor Defense for Deep Reinforcement Learning
 
-## Download large artifacts (Releases)
+## Models, Logs, and MARL Package
 
 This repository tracks **code only**. Due to GitHub size limits (and LFS quota), large artifacts
 (models/checkpoints/logs and the MARL package) are provided as **Release assets**.
@@ -10,7 +10,7 @@ This repository tracks **code only**. Due to GitHub size limits (and LFS quota),
 1) Go to the **Releases** page of this repository and download:
 - `models_logs.zip` (contains `pretrained/`, `clean/`, `drift_logs/`)
 - `BehaviorGuard_MARL.zip` (contains `BehaviorGuard_MARL/`)
-- *(Optional)* `roms.zip` (contains `atari_roms/`)
+- `roms.zip` (contains `atari_roms/`)
 
 2) Unzip all files into the repository root so that you have:
 
