@@ -1,7 +1,15 @@
-*.pyc
-.idea/*
-data/*
 atari_roms/
-# clean/
-# drift_logs/
-# pretrained/
+clean/
+drift_logs/
+pretrained/
+*.bin
+*.data
+*.index
+*.meta
+*.npy
+*.pt
+*.pth
+*.ckptclean/
+pretrained/
+drift_logs/
+atari_roms/
